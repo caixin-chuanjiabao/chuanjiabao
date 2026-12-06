@@ -1,0 +1,14 @@
+传家保名额看板 · GitHub Pages 版
+
+目录结构：
+  index.html        主页（入口，必须叫这个名字）
+  assets/cover.jpg  页面顶部封面图 + 微信分享缩略图
+
+上传方式：把 index.html 和 assets 文件夹一起传到仓库根目录。
+开启 Settings → Pages → Deploy from a branch → main /root。
+
+改数据：编辑 index.html 里「数据区」的 DATA 数组，v 就是该科室已抢占数。
+改完后总数会自动加总，不用手改。
+
+注意：og:image 目前是相对路径 assets/cover.jpg。
+拿到正式网址后，把第 11 行和第 15 行替换成完整网址，微信分享才会稳定带封面。
